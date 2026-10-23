@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Meteabh Aldawsari</h1>
-<h3 align="center">Computer Science student at Shaqra University · Full-stack developer</h3>
+<h3 align="center">Software Engineer · AI Engineer · Data Analyst</h3>
 
 <p align="center">
   <a href="mailto:mteabh@gmail.com"><img src="https://img.shields.io/badge/Email-mteabh%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -10,12 +10,7 @@
 
 ## 🧑‍💻 About me
 
-I'm a software developer studying Computer Science at **Shaqra University**. I care a lot about learning, and I build full-stack applications to get better at solving real-world problems.
-
-- 🌱 **GDSC Leader** at Google Developer Student Club, Shaqra University (2023 – present)
-- ✍️ Former **Content Leader** at GDSC Shaqra University (2022 – 2023)
-- 💡 **Leader** at Edhaah, Shaqra University (2022 – present)
-- 🏢 **Programmer in training** at Barmagaha (2023 – present)
+I'm a **Software Engineer**, **AI Engineer**, and **Data Analyst** with hands-on experience in full-stack development. I believe there's no limit to learning, and I use software, artificial intelligence, and data to build solutions for real-world problems.
 
 ## 🛠️ Tech stack
 
@@ -45,20 +40,6 @@ I'm a software developer studying Computer Science at **Shaqra University**. I c
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-
-## 🚀 Projects
-
-| Project | Description | Built with |
-|---|---|---|
-| **Pofy** | A platform for sharing and gifting portfolios, so people can show their work and achievements easily. | Web |
-| **Movie Website** | A web app for watching and downloading movies and TV shows. | EJS · CSS · JS · Node.js · MongoDB |
-| **Fasel** | UX design for a book-reading app (2022 – 2023). | Figma |
-
-## 📜 Certificates
-
-- 🎓 **The Future of Work Fundamentals**: Udacity × Misk (Jun 2021)
-- 🎓 **UX/UI Design**: Google × Coursera (Sep 2023)
-- 🎓 **Full Stack Development**: Barmagaha (Dec 2023)
 
 ## 📊 GitHub stats
 
