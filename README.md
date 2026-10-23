@@ -3,6 +3,7 @@
 
 <p align="center">
   <a href="mailto:mteabh@gmail.com"><img src="https://img.shields.io/badge/Email-mteabh%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/meteabah-aldawsari-420630208"><img src="https://img.shields.io/badge/LinkedIn-Meteabah%20Aldawsari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/i51tr"><img src="https://img.shields.io/badge/GitHub-i51tr-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
