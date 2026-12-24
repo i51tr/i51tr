@@ -9,7 +9,7 @@
 
 ---
 
-## 🧑‍💻 About me
+##  About me
 
 I'm a **Software Engineer**, **AI Engineer**, and **Data Analyst** with hands-on experience in full-stack development. I believe there's no limit to learning, and I use software, artificial intelligence, and data to build solutions for real-world problems.
 
